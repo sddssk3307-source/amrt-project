@@ -1,0 +1,9 @@
+{"timestamp":"2026-03-11T10:00:00.000000+0000","event_type":"dns","src_ip":"192.168.1.10","dest_ip":"8.8.8.8","dns":{"rrname":"example.com"}}
+{"timestamp":"2026-03-11T10:00:01.000000+0000","event_type":"dns","src_ip":"192.168.1.10","dest_ip":"8.8.8.8","dns":{"rrname":"test.com"}}
+{"timestamp":"2026-03-11T10:00:02.000000+0000","event_type":"dns","src_ip":"192.168.1.10","dest_ip":"8.8.8.8","dns":{"rrname":"abc.com"}}
+{"timestamp":"2026-03-11T10:00:03.000000+0000","event_type":"dns","src_ip":"192.168.1.11","dest_ip":"1.1.1.1","dns":{"rrname":"safe.com"}}
+{"timestamp":"2026-03-11T10:00:04.000000+0000","event_type":"dns","src_ip":"192.168.1.10","dest_ip":"8.8.8.8","dns":{"rrname":"qwe.com"}}
+{"timestamp":"2026-03-11T10:00:05.000000+0000","event_type":"dns","src_ip":"192.168.1.10","dest_ip":"8.8.8.8","dns":{"rrname":"zzz.com"}}
+{"timestamp":"2026-03-11T10:00:06.000000+0000","event_type":"alert","src_ip":"10.0.0.5","dest_ip":"192.168.1.20","alert":{"severity":2,"signature":"ET SCAN Suspicious DNS Query"}}
+{"timestamp":"2026-03-11T10:00:07.000000+0000","event_type":"dns","src_ip":"192.168.1.12","dest_ip":"8.8.4.4","dns":{"rrname":"normal-site.com"}}
+{"timestamp":"2026-03-11T10:00:08.000000+0000","event_type":"dns","src_ip":"192.168.1.12","dest_ip":"8.8.4.4","dns":{"rrname":"another-site.com"}}

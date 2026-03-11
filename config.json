@@ -1,0 +1,10 @@
+
+{
+  "log_file": "logs/eve.jsonl",
+  "report_dir": "reports",
+  "dns_threshold": 3,
+  "cvss_threshold": 7.0,
+  "vulners_api_url": "https://vulners.com/api/v3/search/lucene/",
+  "vulners_query": "bulletinFamily:software",
+  "vulners_size": 15
+}
